@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link rel="stylesheet" href="assets/css/mylaibrary.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/all.min.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <nav class="fixed-top">
+            <header class="header d-flex justify-content-between py-1">
+                <div class="right-header d-flex align-items-center gap-3">
+                    <div class="logo d-none d-md-block">
+                        <a href="/">لوحة تحكم المتجر</a>
+                    </div>
+                    <div class="px-3"> <a href="#"><i class="fa-solid fa-bars-staggered" id="toggle-sidebar"></i></a>
+                    </div>
+                    <form action="" class="d-none d-md-block">
+                        <input type="text" class="form-control" placeholder="اكتب اسم المنتج">
+                    </form>
+                </div>
+                <div class="left-header d-flex align-items-center gap-3 px-3">
+                    <div class="icons d-flex gap-3">
+
+                        <div class="messages-container position-relative" id="messages-container">
+                            <i class="fa-regular fa-comments position-relative comments"></i>
+                            <ul class="messages-area position-absolute bg-white text-center" id="messages-area">
+                                <div class="messages-header">
+                                    <h3 class="text-success">الرسائل</h3>
+                                </div>
+                                <li class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                                        <div style="width: 10px; height: 10px;" class="spinner-grow text-success"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <img src="assets/photoes/massages/1.png" alt="">
+                                        <h4>محمد البكور</h4>
+                                    </div>
+                                    <i class="fa-regular fa-comments text-success"></i>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                                        <div style="width: 10px; height: 10px;" class="spinner-grow text-success"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <img src="assets/photoes/massages/2.png" alt="">
+                                        <h4>أويس الريس</h4>
+                                    </div>
+                                    <i class="fa-regular fa-comments text-success"></i>
+                                </li>
+                                <li class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                                        <div style="width: 10px; height: 10px;" class="spinner-grow text-success"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <img src="assets/photoes/massages/3.png" alt="">
+                                        <h4>جلال الغالي</h4>
+                                    </div>
+                                    <i class="fa-regular fa-comments text-success"></i>
+                                </li>
+                                <a href="" class="all-messages-container">عرض جميع الرسائل</a>
+                            </ul>
+                        </div>
+                        <div class="gmail-container position-relative" id="gmail-container">
+                            <i class="fa-regular fa-envelope"></i>
+                            <ul class="gmail-area position-absolute bg-white text-center" id="gmail-area">
+                                <div class="gmail-header">
+                                    <h3 class="text-danger">البريد</h3>
+                                </div>
+                                <li class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                                        <div style="width: 10px; height: 10px;" class="spinner-grow text-danger"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <img src="assets/photoes/email.png" alt="">
+                                        <h4>محمد الزير</h4>
+                                    </div>
+                                    <i class="fa-regular fa-envelope text-danger"></i>
+                                </li>
+                                <a href="" class="all-masige-container">عرض جميع رسائل البريد</a>
+                            </ul>
+                        </div>
+                        <div class="bell-container position-relative" id="bell-container">
+                            <i class="fa-regular fa-bell position-relative bell"></i>
+                            <ul class="bell-area position-absolute bg-white text-center" id="bell-area">
+                                <div class="bell-header">
+                                    <h3 class="text-primary">الاشعارات</h3>
+                                </div>
+                                <li class="d-flex align-items-center justify-content-between">
+                                    <div class="item-menu-right">
+                                        <div class="d-flex align-items-center justify-content-between flex-row">
+                                            <p>دخل ياسين إلى المنصة</p>
+                                            <i class="fa-regular fa-bell text-primary"></i>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between flex-row">
+                                            <p>يريد محمد مراسلتك</p>
+                                            <i class="fa-regular fa-bell text-primary"></i>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between flex-row">
+                                            <p>هناك طلب توصيل</p>
+                                            <i class="fa-regular fa-bell text-primary"></i>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between flex-row">
+                                            <p>يوجد طلب على كتبك</p>
+                                            <i class="fa-regular fa-bell text-primary"></i>
+                                        </div>
+                                        <div class="d-flex align-items-center justify-content-between flex-row">
+                                            <p>تم نكزك</p>
+                                            <i class="fa-regular fa-bell text-primary"></i>
+                                        </div>
+                                    </div>
+                                </li>
+                                <a href="" class="all-bell-container">عرض جميع الاشعارات</a>
+                            </ul>
+                        </div>
+                        <div class="comaint-container position-relative" id="comaint-container">
+                            <i class="fa-regular fa-comment"></i>
+                            <ul class="comaint-area position-absolute bg-white text-center" id="comaint-area">
+                                <div class="comaint-header">
+                                    <h3 class="">التعليقات</h3>
+                                </div>
+                                <li class="d-flex align-items-center justify-content-between">
+                                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                                        <div style="width: 10px; height: 10px;" class="spinner-grow text-warning"
+                                            role="status">
+                                            <span class="visually-hidden">Loading...</span>
+                                        </div>
+                                        <h4>ما من تعليقات اليوم (0)</h4>
+                                    </div>
+                                    <i class="fa-regular fa-envelope text-warning"></i>
+                                </li>
+                                <a href="" class="all-masige-container">عرض جميع التعليقات</a>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="avatar">
+                        <img src="assets/photoes/avatar.png" alt="">
+                    </div>
+                    <a data-bs-toggle="offcanvas" href="#users-online"><i
+                            class="fa-solid fa-chart-bar active-users"></i></a>
+                </div>
+            </header>
+        </nav>
+
+        <div class="sidebar" id="sidebar">
+            <div class="profile">
+                <img src="assets/photoes/avatar.png" alt="">
+                <h3>ياسين البكور</h3>
+            </div>
+            <ul class="ul-sidebar">
+                <li class="mb-2">
+                    <i class="fa-solid fa-house-user fs-5"></i>
+                    <a href="index.html" class="m-r-10">الصفحة الرئيسة</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-suitcase"></i>
+                    <a href="books.html" class="m-r-10">الكتب الدراسية</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <a href="students.html" class="m-r-10">كافة الطلاب</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <a href="teachers.html" class="m-r-10">المدرسين</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-key"></i>
+                    <a href="permission.html" class="m-r-10">الصلاحيات</a>
+                </li>
+                <li class="mb-2">
+                    <i class="fa-solid fa-globe"></i>
+                    <a href="blog.html" class="m-r-10">المدونة</a>
+                </li>
+                <li class="mb-2 activ">
+                    <i class="fa-solid fa-gear"></i>
+                    <a href="srtting.html" class="m-r-10">الاعدادات</a>
+                </li>
+            </ul>
+        </div>
+        <div class="content p-3" id="content">
+            <div class="inner-content">
+                <h2 class="title-teacher text-center"> الإعدادات</h2>
+                <div class="container-fluid">
+                    <section class="settings-section py-5 bg-light">
+                        <div class="container">
+                            <div class="row g-4">
+
+                                <!-- إعداد اللغة -->
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="setting-card shadow-sm">
+                                        <div class="setting-icon">
+                                            <i class="fa-solid fa-language fa-2x text-primary"></i>
+                                        </div>
+                                        <h5 class="mt-3">اللغة</h5>
+                                        <p class="text-muted">اختَر لغة عرض الموقع لتسهيل تصفحك.</p>
+                                        <select class="form-select mt-2">
+                                            <option>العربية</option>
+                                            <option>الإنجليزية</option>
+                                            <option>الفرنسية</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <!-- إعداد الإشعارات -->
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="setting-card shadow-sm">
+                                        <div class="setting-icon">
+                                            <i class="fa-solid fa-bell fa-2x text-warning"></i>
+                                        </div>
+                                        <h5 class="mt-3">الإشعارات</h5>
+                                        <p class="text-muted">تفعيل أو إيقاف الإشعارات على موقعك.</p>
+                                        <label class="switch mt-2">
+                                            <input type="checkbox" checked>
+                                            <span class="slider"><span class="knob"></span></span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- إعداد الثيم -->
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="setting-card shadow-sm">
+                                        <div class="setting-icon">
+                                            <i class="fa-solid fa-moon fa-2x text-dark"></i>
+                                        </div>
+                                        <h5 class="mt-3">الثيم</h5>
+                                        <p class="text-muted">اختر بين الوضع الفاتح أو الداكن لتصفح مريح.</p>
+                                        <label class="switch mt-2">
+                                            <input type="checkbox">
+                                            <span class="slider"><span class="knob"></span></span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- إعداد الخصوصية -->
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="setting-card shadow-sm">
+                                        <div class="setting-icon">
+                                            <i class="fa-solid fa-user-shield fa-2x text-success"></i>
+                                        </div>
+                                        <h5 class="mt-3">الخصوصية</h5>
+                                        <p class="text-muted">تحكم في من يستطيع رؤية بياناتك على الموقع.</p>
+                                        <button class="btn btn-primary mt-2">تعديل</button>
+                                    </div>
+                                </div>
+
+                                <!-- إعداد الحساب -->
+                                <div class="col-md-6 col-lg-4">
+                                    <div class="setting-card shadow-sm">
+                                        <div class="setting-icon">
+                                            <i class="fa-solid fa-user-cog fa-2x text-info"></i>
+                                        </div>
+                                        <h5 class="mt-3">إعدادات الحساب</h5>
+                                        <p class="text-muted">تغيير كلمة المرور وتحديث البيانات الشخصية.</p>
+                                        <button class="btn btn-info mt-2 text-white">تعديل</button>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </section>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- users online list -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="users-online" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header text-b-secondary border-b-offca">
+            <h5 class="offcanvas-title text-b-secondary" id="offcanvasExampleLabel">
+                المستخدمين المتصلين
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body text-b-secondary">
+            <div class="alert alert-success"> مستخدمين البرتية المسائية </div>
+            <div class="item-side-menu d-flex justify-content-between mb-3">
+                <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+                    <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="rounded-circle" src="assets/photoes/users/1.png" alt="">
+                    <h4>أيمن الحسين</h4>
+                </div>
+                <div class="contact-info">
+                    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="item-side-menu d-flex justify-content-between mb-3">
+                <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+                    <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="rounded-circle" src="assets/photoes/users/2.png" alt="">
+                    <h4>سليم الحلوة</h4>
+                </div>
+                <div class="contact-info">
+                    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="item-side-menu d-flex justify-content-between mb-3">
+                <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+                    <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="rounded-circle" src="assets/photoes/users/3.png" alt="">
+                    <h4>شادي الفادي</h4>
+                </div>
+                <div class="contact-info">
+                    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="item-side-menu d-flex justify-content-between mb-3">
+                <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+                    <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="rounded-circle" src="assets/photoes//users/4.png" alt="">
+                    <h4>عبد الرحمن</h4>
+                </div>
+                <div class="contact-info">
+                    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="item-side-menu d-flex justify-content-between mb-3">
+                <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+                    <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="rounded-circle" src="assets/photoes/users/5.png" alt="">
+                    <h4>أحمد الرف</h4>
+                </div>
+                <div class="contact-info">
+                    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+            <div class="item-side-menu d-flex justify-content-between mb-3">
+                <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+                    <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <img class="rounded-circle" src="assets/photoes/users/6.png" alt="">
+                    <h4>هلا شحدو</h4>
+                </div>
+                <div class="contact-info">
+                    <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+                    <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <script src="assets/js/datatables.js"></script>
+    <script src="assets/js/apexcharts.js"></script>
+    <script src="assets/js/charts.js"></script>
+    <script src="assets/js/bootstrap.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>

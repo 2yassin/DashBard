@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>teachers</title>
+  <link rel="stylesheet" href="assets/css/bootstrap.css">
+  <link rel="stylesheet" href="assets/css/mylaibrary.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/all.min.css">
+
+</head>
+
+<body>
+
+  <div class="wrapper">
+    <nav class="fixed-top">
+      <header class="header d-flex justify-content-between py-1">
+        <div class="right-header d-flex align-items-center gap-3">
+          <div class="logo d-none d-md-block">
+            <a href="/">لوحة تحكم المتجر</a>
+          </div>
+          <div class="px-3"> <a href="#"><i class="fa-solid fa-bars-staggered" id="toggle-sidebar"></i></a></div>
+          <form action="" class="d-none d-md-block">
+            <input type="text" class="form-control" placeholder="اكتب اسم المنتج">
+          </form>
+        </div>
+        <div class="left-header d-flex align-items-center gap-3 px-3">
+          <div class="icons d-flex gap-3">
+            
+              <div class="messages-container position-relative" id="messages-container">
+                <i class="fa-regular fa-comments position-relative comments"></i>
+                <ul class="messages-area position-absolute bg-white text-center" id="messages-area">
+                  <div class="messages-header">
+                    <h3 class="text-success">الرسائل</h3>
+                  </div>
+                  <li class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                      <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                      </div>
+                      <img src="assets/photoes/massages/1.png" alt="">
+                      <h4>محمد البكور</h4>
+                    </div>
+                    <i class="fa-regular fa-comments text-success"></i>
+                  </li>
+                  <li class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                      <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                      </div>
+                      <img src="assets/photoes/massages/2.png" alt="">
+                      <h4>أويس الريس</h4>
+                    </div>
+                    <i class="fa-regular fa-comments text-success"></i>
+                  </li>
+                  <li class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                      <div style="width: 10px; height: 10px;" class="spinner-grow text-success" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                      </div>
+                      <img src="assets/photoes/massages/3.png" alt="">
+                      <h4>جلال الغالي</h4>
+                    </div>
+                    <i class="fa-regular fa-comments text-success"></i>
+                  </li>
+                  <a href="" class="all-messages-container">عرض جميع الرسائل</a>
+                </ul>
+              </div>
+              <div class="gmail-container position-relative" id="gmail-container">
+                <i class="fa-regular fa-envelope"></i>
+                <ul class="gmail-area position-absolute bg-white text-center" id="gmail-area">
+                  <div class="gmail-header">
+                    <h3 class="text-danger">البريد</h3>
+                  </div>
+                  <li class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                      <div style="width: 10px; height: 10px;" class="spinner-grow text-danger" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                      </div>
+                      <img src="assets/photoes/email.png" alt="">
+                      <h4>محمد الزير</h4>
+                    </div>
+                    <i class="fa-regular fa-envelope text-danger"></i>
+                  </li>
+                  <a href="" class="all-masige-container">عرض جميع رسائل البريد</a>
+                </ul>
+              </div>
+              <div class="bell-container position-relative" id="bell-container">
+                <i class="fa-regular fa-bell position-relative bell"></i>
+                <ul class="bell-area position-absolute bg-white text-center" id="bell-area">
+                  <div class="bell-header">
+                    <h3 class="text-primary">الاشعارات</h3>
+                  </div>
+                  <li class="d-flex align-items-center justify-content-between">
+                    <div class="item-menu-right">
+                      <div class="d-flex align-items-center justify-content-between flex-row">
+                        <p>دخل ياسين إلى المنصة</p>
+                        <i class="fa-regular fa-bell text-primary"></i>
+                      </div>
+                      <div class="d-flex align-items-center justify-content-between flex-row">
+                        <p>يريد محمد مراسلتك</p>
+                        <i class="fa-regular fa-bell text-primary"></i>
+                      </div>
+                      <div class="d-flex align-items-center justify-content-between flex-row">
+                        <p>هناك طلب توصيل</p>
+                        <i class="fa-regular fa-bell text-primary"></i>
+                      </div>
+                      <div class="d-flex align-items-center justify-content-between flex-row">
+                        <p>يوجد طلب على كتبك</p>
+                        <i class="fa-regular fa-bell text-primary"></i>
+                      </div>
+                      <div class="d-flex align-items-center justify-content-between flex-row">
+                        <p>تم نكزك</p>
+                        <i class="fa-regular fa-bell text-primary"></i>
+                      </div>
+                    </div>
+                  </li>
+                  <a href="" class="all-bell-container">عرض جميع الاشعارات</a>
+                </ul>
+              </div>
+              <div class="comaint-container position-relative" id="comaint-container">
+                <i class="fa-regular fa-comment"></i>
+                <ul class="comaint-area position-absolute bg-white text-center" id="comaint-area">
+                  <div class="comaint-header">
+                    <h3 class="">التعليقات</h3>
+                  </div>
+                  <li class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex gap-3 align-items-center item-menu-right">
+                      <div style="width: 10px; height: 10px;" class="spinner-grow text-warning" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                      </div>
+                      <h4>ما من تعليقات اليوم (0)</h4>
+                    </div>
+                    <i class="fa-regular fa-envelope text-warning"></i>
+                  </li>
+                  <a href="" class="all-masige-container">عرض جميع التعليقات</a>
+                </ul>
+              </div>
+          </div>
+          <div class="avatar">
+            <img src="assets/photoes/avatar.png" alt="">
+          </div>
+          <a data-bs-toggle="offcanvas" href="#users-online"><i class="fa-solid fa-chart-bar active-users"></i></a>
+        </div>
+      </header>
+    </nav>
+
+    <div class="sidebar" id="sidebar">
+      <div class="profile">
+        <img src="assets/photoes/avatar.png" alt="">
+        <h3>ياسين البكور</h3>
+      </div>
+      <ul class="ul-sidebar">
+        <li class="mb-2">
+          <i class="fa-solid fa-house-user fs-5"></i>
+          <a href="index.html" class="m-r-10">الصفحة الرئيسة</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-suitcase"></i>
+          <a href="books.html" class="m-r-10">الكتب الدراسية</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-user-graduate"></i>
+          <a href="students.html" class="m-r-10">كافة الطلاب</a>
+        </li>
+        <li class="mb-2 activ">
+          <i class="fa-solid fa-user-tie"></i>
+          <a href="teachers.html" class="m-r-10">المدرسين</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-key"></i>
+          <a href="permission.html" class="m-r-10">الصلاحيات</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-globe"></i>
+          <a href="blog.html" class="m-r-10">المدونة</a>
+        </li>
+        <li class="mb-2">
+          <i class="fa-solid fa-gear"></i>
+          <a href="srtting.html" class="m-r-10">الاعدادات</a>
+        </li>
+      </ul>
+    </div>
+    <div class="content pt-3" id="content">
+      <div class="inner-content">
+        <div class="container-fluid">
+          <h4 class="title-teacher text-center p-2 m-r-0 m-l-0 mb-2">مدرسينا</h4>
+
+          <div class="row">
+            <div class="col-md-4 col-lg-4">
+              <div class="card teacher-box border-0 shadow-lg p-2">
+                <div class="teacher-img">
+                  <img height="400" src="assets/photoes/teacher/teacher1.png" class="card-img-top rounded-3"
+                    alt="Teacher">
+                  <!-- أيقونات مخفية -->
+                  <div class="overlay-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="fw-bold">أ. أحمد الخطيب</h5>
+                  <p class="text-muted">مدرّس برمجة بخبرة ٥ سنوات، يبسّط المفاهيم المعقّدة بطريقة
+                    محببة للطلاب.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4">
+              <div class="card teacher-box border-0 shadow-lg p-2">
+                <div class="teacher-img">
+                  <img height="400" src="assets/photoes/teacher/teacher2.png" class="card-img-top rounded-3"
+                    alt="Teacher">
+                  <!-- أيقونات مخفية -->
+                  <div class="overlay-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="fw-bold">أ. محمد الرفاعي</h5>
+                  <p class="text-muted">مدرّس شبكات بخبرة ٧ سنوات، يبسّط المفاهيم التقنية الصعبة بخطوات واضحة .</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4">
+              <div class="card teacher-box border-0 shadow-lg p-2">
+                <div class="teacher-img">
+                  <img height="400" src="assets/photoes/teacher/teacher3.png" class="card-img-top rounded-3"
+                    alt="Teacher">
+                  <!-- أيقونات مخفية -->
+                  <div class="overlay-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="fw-bold">أ. خالد عمر</h5>
+                  <p class="text-muted">مدرّس قواعد بيانات بخبرة ٦ سنوات، يشرح المفاهيم بطريقة عملية.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4">
+              <div class="card teacher-box border-0 shadow-lg p-2">
+                <div class="teacher-img">
+                  <img height="400" src="assets/photoes/teacher/teacher4.png" class="card-img-top rounded-3"
+                    alt="Teacher">
+                  <!-- أيقونات مخفية -->
+                  <div class="overlay-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="fw-bold"> أ. نور الدين الحسن</h5>
+                  <p class="text-muted">مدرّس ذكاء اصطناعي بخبرة ٤ سنوات، يشرح بأسلوب ممتع يربط بين الخوارزميات
+                    والتطبيقات الحديثة.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4">
+              <div class="card teacher-box border-0 shadow-lg p-2">
+                <div class="teacher-img">
+                  <img height="400" src="assets/photoes/teacher/teacher5.png" class="card-img-top rounded-3"
+                    alt="Teacher">
+                  <!-- أيقونات مخفية -->
+                  <div class="overlay-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="fw-bold">أ. ليلى عبد الرحمن</h5>
+                  <p class="text-muted">مدرّسة تطوير مواقع بخبرة ٥ سنوات، تعشق تنظيم الأكواد وتحويل الأفكار إلى مواقع
+                    تفاعلية جذّابة.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 col-lg-4">
+              <div class="card teacher-box border-0 shadow-lg p-2">
+                <div class="teacher-img">
+                  <img height="400" src="assets/photoes/teacher/teacher6.png" class="card-img-top rounded-3"
+                    alt="Teacher">
+                  <!-- أيقونات مخفية -->
+                  <div class="overlay-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="fw-bold">أ. سارة المصري</h5>
+                  <p class="text-muted">مدرّسة تصميم واجهات بخبرة ٤ سنوات، تركّز على دمج الجمال مع البساطة لتجعل تجربة
+                    المستخدم ممتعة وواضحة.</p>
+                </div>
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+  <!-- users online list -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="users-online" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header text-b-secondary border-b-offca">
+      <h5 class="offcanvas-title text-b-secondary" id="offcanvasExampleLabel">
+        المستخدمين المتصلين
+      </h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body text-b-secondary">
+      <div class="alert alert-success"> مستخدمين البرتية المسائية </div>
+      <div class="item-side-menu d-flex justify-content-between mb-3">
+        <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img class="rounded-circle" src="assets/photoes/users/1.png" alt="">
+          <h4>أيمن الحسين</h4>
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex justify-content-between mb-3">
+        <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img class="rounded-circle" src="assets/photoes/users/2.png" alt="">
+          <h4>سليم الحلوة</h4>
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex justify-content-between mb-3">
+        <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img class="rounded-circle" src="assets/photoes/users/3.png" alt="">
+          <h4>شادي الفادي</h4>
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex justify-content-between mb-3">
+        <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img class="rounded-circle" src="assets/photoes//users/4.png" alt="">
+          <h4>عبد الرحمن</h4>
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex justify-content-between mb-3">
+        <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img class="rounded-circle" src="assets/photoes/users/5.png" alt="">
+          <h4>أحمد الرف</h4>
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex justify-content-between mb-3">
+        <div class="avatar-info d-flex align-items-center gap-2 position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img class="rounded-circle" src="assets/photoes/users/6.png" alt="">
+          <h4>هلا شحدو</h4>
+        </div>
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- intl-tel-input JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js"></script>
+  <script>
+    const input = document.querySelector("#phone");
+    window.intlTelInput(input, {
+      initialCountry: "auto",
+      geoIpLookup: function (callback) {
+        fetch('https://ipinfo.io/json?token=<YOUR_TOKEN>', { headers: { 'Accept': 'application/json' } })
+          .then((resp) => resp.json())
+          .then((resp) => { callback(resp.country); })
+          .catch(() => { callback('us'); });
+      },
+      utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+      // تفعيل خيار البحث
+      allowDropdown: true,
+      autoHideDialCode: true,
+      autoPlaceholder: "polite",
+      dropdownContainer: document.body,
+      excludeCountries: ["us"],
+      formatOnDisplay: true,
+      hiddenInput: "full_number",
+      nationalMode: true,
+      separateDialCode: true,
+      preferredCountries: ['us', 'gb', 'ca'],
+      customContainer: "intl-tel-input separate-dial-code",
+      separateDialCode: true,
+      initialCountry: "auto",
+      excludeCountries: ["af", "al"],
+      geoIpLookup: function (callback) {
+        fetch("https://ipinfo.io", {
+          headers: { "Accept": "application/json" }
+        }).then((resp) => resp.json()).then((resp) => {
+          const countryCode = (resp && resp.country) ? resp.country : "us";
+          callback(countryCode);
+        });
+      },
+      utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js",
+      // إضافة البحث
+      placeholderNumberType: "MOBILE",
+      separateDialCode: true
+    });
+  </script>
+  <script src="assets/js/datatables.js"></script>
+  <script src="assets/js/apexcharts.js"></script>
+  <script src="assets/js/charts.js"></script>
+  <script src="assets/js/bootstrap.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
